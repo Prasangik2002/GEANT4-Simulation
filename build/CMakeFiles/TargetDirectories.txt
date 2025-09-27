@@ -1,0 +1,7 @@
+/home/prasangik/GEANT_4_10/kaushik/build/CMakeFiles/NeutronSource.dir
+/home/prasangik/GEANT_4_10/kaushik/build/CMakeFiles/edit_cache.dir
+/home/prasangik/GEANT_4_10/kaushik/build/CMakeFiles/rebuild_cache.dir
+/home/prasangik/GEANT_4_10/kaushik/build/CMakeFiles/list_install_components.dir
+/home/prasangik/GEANT_4_10/kaushik/build/CMakeFiles/install.dir
+/home/prasangik/GEANT_4_10/kaushik/build/CMakeFiles/install/local.dir
+/home/prasangik/GEANT_4_10/kaushik/build/CMakeFiles/install/strip.dir

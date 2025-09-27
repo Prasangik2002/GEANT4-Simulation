@@ -1,0 +1,34 @@
+#
+# Macro file for "AmBe.cc"
+#
+/control/verbose 2
+/run/verbose 2
+#
+/testhadr/det/setAbsorMat G4_Be
+/testhadr/det/setContMat G4_Galactic
+/testhadr/det/setAbsorRadius 2.0 mm
+/testhadr/det/setAbsorLength 1.0 mm
+#/testhadr/det/setContThick  0.001 mm
+#
+/run/initialize
+#
+/process/list
+#
+/gun/particle ion
+#/gun/ion 95 241
+/gun/ion 1 1
+#/gun/energy 40.0 eV
+/gun/energy 25.0 MeV
+#
+/analysis/setFileName NeutronSource.root
+/analysis/h1/set 1 100  0. 25.0  MeV #total energy deposition
+/analysis/h1/set 3 100  0. 25.0  MeV #total energy flow
+/analysis/h1/set 4 100  0. 25.0  MeV #gammas
+/analysis/h1/set 6 100  0. 25.0  MeV #neutrons
+/analysis/h1/set 7 100  0. 25.0  MeV #proton
+/analysis/h1/set 9 100  0. 25.0  MeV #alpha
+/analysis/h1/set 14  100  0. 25.0  MeV #neutrons in scorer
+#
+/run/printProgress 200000000
+#
+/run/beamOn 1000000000
