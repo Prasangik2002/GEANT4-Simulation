@@ -5,7 +5,7 @@ This repository documents my research internship project at VECC Kolkata, where 
 
 # Methods & Tools
 **GEANT4.11.3 (C++ framework)** for reaction simulation.
-Implemented Physics Lists: 'QGSP_BIC_ALLHP' , 'QGSP_BERT_HP', 'QGSP_BIC_HP', 'FTFP_BERT_HP'.
+Implemented Physics Lists: 'QGSP_BIC_ALLHP' , 'QGSP_BERT_HP', 'QGSP_BIC_HP', 'FTFP_BERT_HP' with G4ChargeExchange(cross-sections taken from ENDFB/VII library).
 Custom classes: 'PrimaryActionGenerator', 'ConstructSDAndField', 'PhysicsList'.
 **Multithreading** for improved compuattional efficiency.
 Data analysis with **Python (Numpy, Matplotlib)**.
